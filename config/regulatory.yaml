@@ -1,0 +1,64 @@
+regulatory:
+  # Paths are relative to the working directory. Use plain FASTA for BWA.
+  atac:
+    ERR13866129:
+      species: Pipistrellus pygmaeus
+      reference: data/regulatory/GCA_949987585.2.fa
+      r1: data/regulatory/ERR13866129_1.fastq.gz
+      r2: data/regulatory/ERR13866129_2.fastq.gz
+      assembly_length: 1900276856
+      exclude_contig: CATLKC020000251.1   # nuclear, historical display track
+      first_mate: false
+    ERR13947460:
+      species: Miniopterus schreibersii
+      reference: data/regulatory/GCF_964146895.1.fa
+      r1: data/regulatory/ERR13947460_1.fastq.gz
+      r2: data/regulatory/ERR13947460_2.fastq.gz
+      assembly_length: 1850590334
+      exclude_contig: NW_027669692.1       # nuclear, historical display track
+      first_mate: false
+    ERR13866154:
+      species: Rhinolophus hipposideros
+      reference: data/regulatory/GCF_964194185.1.fa
+      r1: data/regulatory/ERR13866154_1.fastq.gz
+      r2: data/regulatory/ERR13866154_2.fastq.gz
+      assembly_length: 2171328640
+      exclude_contig: NW_027669499.1       # annotated mitochondrial contig
+      first_mate: true
+  human_bigwig: data/regulatory/ENCFF827YBL.bigWig
+  # GRCh38 reporter inserts and mapped bat homologs, BED0.
+  # Each window is centered on the insert midpoint rounded to 100 bp.
+  figure3_loci:
+    Human:
+      RYR2-P: [chr1, 237041929, 237042278, "+"]
+      CAMK2D-E: [chr4, 113760154, 113760366, "+"]
+    ERR13866129:
+      RYR2-P: [OX465322.2, 13889073, 13889387, "-"]
+      CAMK2D-E: [OX465307.2, 98663416, 98663635, "+"]
+    ERR13947460:
+      RYR2-P: [NC_138123.1, 16238452, 16238724, "+"]
+      CAMK2D-E: [NC_138105.1, 6302301, 6302597, "+"]
+    ERR13866154:
+      RYR2-P: [NC_138072.1, 21554606, 21554889, "-"]
+      CAMK2D-E: [NC_138062.1, 972427, 972552, "+"]
+  # Archived domains called on the Myotis nattereri 10-kb contact matrix.
+  hic_domains: data/regulatory/ERR13363410_TADs_domains.bed
+  # Bat assembly GCA_964212035.2. BAR (BED0) and whole gene (GFF1).
+  hic_loci:
+    RYR2:
+      contig: OZ125696.2
+      bar: [4952142, 4952231]
+      gene: [4952414, 5154750]
+    CAMK2D:
+      contig: OZ125680.2
+      bar: [1343546, 1343608]
+      gene: [1191279, 1344781]
+  reporter_prism: data/regulatory/reporter_assays.prism
+  # Optional raw-read Hi-C route. Supply Bowtie2's six .bt2 files at index_prefix.
+  hic_raw:
+    executable: HiC-Pro
+    r1: data/regulatory/ERR13363410_R1.fastq.gz
+    r2: data/regulatory/ERR13363410_R2.fastq.gz
+    index_prefix: data/regulatory/mMyoNat
+    sizes: data/regulatory/mMyoNat.chrom.sizes
+    fragments: data/regulatory/Myotis_nattereri_Arima_v2.bed

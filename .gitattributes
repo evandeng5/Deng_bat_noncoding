@@ -1,0 +1,7 @@
+# Keep workflow inputs and shell fragments portable between Windows and Linux.
+Snakefile text eol=lf
+workflow/** text eol=lf
+config/** text eol=lf
+tests/** text eol=lf
+.github/workflows/** text eol=lf
+docs/validation/*.tsv text eol=lf

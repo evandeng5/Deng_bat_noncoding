@@ -1,0 +1,9 @@
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.5
+  - bioconductor-rgreat=2.12.2
+  - bioconductor-simplifyenrichment=2.4.1
+  - bioconductor-org.hs.eg.db=3.22.0
+  - bioconductor-bsgenome.hsapiens.ucsc.hg38

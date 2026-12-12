@@ -1,0 +1,9 @@
+expression:
+  # archive: refit the v14 count/length object. salmon: recreate matrices from quant.sf.
+  input_type: archive
+  archive: data/expression/phylo_data.rds
+  samples: config/expression_samples.tsv
+  quant_pattern: data/expression/quants/{species}/{sample}/quant.sf
+  gff_pattern: data/expression/annotations/{species}.gff.gz
+  # The workflow builds these maps from RefSeq GFF3. Optionally point to precomputed TSVs.
+  mapping_pattern: results/expression/maps/{species}.tsv

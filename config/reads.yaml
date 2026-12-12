@@ -1,0 +1,10 @@
+# Optional overlay for the expression target, selected with --configfile.
+expression:
+  input_type: salmon
+  quant_pattern: results/expression/from_reads/{species}/{sample}/quant.sf
+
+reads:
+  samples: config/reads_samples.tsv
+  # Species-specific, decoy-aware Salmon indexes. The transcript accession
+  # versions must match the reference annotation used for the tximport map.
+  index_pattern: data/expression/index/{species}

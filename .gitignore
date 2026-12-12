@@ -1,0 +1,7 @@
+/data/
+/results/
+/.snakemake/
+__pycache__/
+*.pyc
+/.pytest_cache/
+/config/local*.yaml

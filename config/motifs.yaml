@@ -1,0 +1,20 @@
+motifs:
+  # maf: extract the windows below; aligned: use the corresponding gap-preserving FASTAs.
+  input_type: maf
+  database: data/motifs/H14CORE_meme_format.meme
+  loci:
+    RYR2-P:
+      human_src: Human.NC_000001.11
+      start: 237041929
+      end: 237042278
+      species_count: 20
+      # Optional locus-specific MAF; the default reuses discovery.maf.
+      # maf: data/motifs/NC_000001.11.maf
+      aligned: data/motifs/BAR073_RYR2.21sp.aligned.fa
+    CAMK2D-E:
+      human_src: Human.NC_000004.12
+      start: 113760171
+      end: 113760366
+      species_count: 21
+      # maf: data/motifs/NC_000004.12.maf
+      aligned: data/motifs/BAR250_CAMK2D.21sp.aligned.fa

@@ -1,0 +1,5 @@
+annotation:
+  bars: results/discovery/INT_01.bars.bed
+  cnes: results/discovery/tested_cnes.bed
+  screen: data/annotation/GRCh38-cCREs.bed
+  screen_sha256: d53dd192912eee5ac8f37ab39daf0dde3e81d8b95d2d9b4d54edceb971872ebc

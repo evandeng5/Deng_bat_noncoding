@@ -1,0 +1,69 @@
+discovery:
+  # All 24 human nuclear chromosomes. MAF, GFF and PHAST use RefSeq names.
+  chromosomes:
+    NC_000001.11: chr1
+    NC_000002.12: chr2
+    NC_000003.12: chr3
+    NC_000004.12: chr4
+    NC_000005.10: chr5
+    NC_000006.12: chr6
+    NC_000007.14: chr7
+    NC_000008.11: chr8
+    NC_000009.12: chr9
+    NC_000010.11: chr10
+    NC_000011.10: chr11
+    NC_000012.12: chr12
+    NC_000013.11: chr13
+    NC_000014.9: chr14
+    NC_000015.10: chr15
+    NC_000016.10: chr16
+    NC_000017.11: chr17
+    NC_000018.10: chr18
+    NC_000019.10: chr19
+    NC_000020.11: chr20
+    NC_000021.9: chr21
+    NC_000022.11: chr22
+    NC_000023.11: chrX
+    NC_000024.10: chrY
+  maf: data/discovery/maf/{chrom}.maf
+  model_6sp: data/discovery/models/nonconserved-all-4d_6sp.mod
+  model_21sp: data/discovery/models/nonconserved-all-4d_21sp.mod
+  # Final named model used with the revised Figure 1 topology.
+  model_21sp_sha256: 9421384ad555015a7dc2e46c29d4a40237a86f01ae7bfa9e5ab4399ac03953e6
+  refseq_gff: data/discovery/GCF_000001405.40-RS_2023_10.gff.gz
+  active_branches: [INT_01]
+  # Final branch manifest for Figure S2 / Table S2.
+  branches:
+    INT_01: Cynopterus_sphinx_Indian_short_nosed_fruit_bat-Rhynchonycteris_naso_proboscis_bat
+    INT_02: Cynopterus_sphinx_Indian_short_nosed_fruit_bat-Aselliscus_stoliczkanus_Stoliczkas_tridentbat
+    INT_03: Cynopterus_sphinx_Indian_short_nosed_fruit_bat-Rousettus_aegyptiacus_Egyptian_rousette
+    INT_04: Aselliscus_stoliczkanus_Stoliczkas_tridentbat-Rhinolophus_ferrumequinum_greater_horseshoe_bat
+    INT_05: Rhynchonycteris_naso_proboscis_bat-Pteronotus_mesoamericanus_bats
+    INT_06: Pteronotus_mesoamericanus_bats-Tadarida_brasiliensis_Brazilian_free_tailed_bat
+    INT_07: Pteronotus_mesoamericanus_bats-Desmodus_rotundus_common_vampire_bat
+    INT_08: Desmodus_rotundus_common_vampire_bat-Phyllostomus_discolor_pale_spear_nosed_bat
+    INT_09: Phyllostomus_discolor_pale_spear_nosed_bat-Sturnira_hondurensis_bats
+    INT_10: Sturnira_hondurensis_bats-Artibeus_lituratus_great_fruit_eatingbat
+    INT_11: Tadarida_brasiliensis_Brazilian_free_tailed_bat-Antrozous_pallidus_pallid_bat
+    INT_12: Antrozous_pallidus_pallid_bat-Myotis_myotis_bats
+    INT_13: Antrozous_pallidus_pallid_bat-Eptesicus_fuscus_big_brown_bat
+    INT_14: Myotis_myotis_bats-Myotis_yumanensis_bats
+    TIP_01: Cynopterus_sphinx_Indian_short_nosed_fruit_bat
+    TIP_02: Rousettus_aegyptiacus_Egyptian_rousette
+    TIP_03: Aselliscus_stoliczkanus_Stoliczkas_tridentbat
+    TIP_04: Rhinolophus_ferrumequinum_greater_horseshoe_bat
+    TIP_05: Rhynchonycteris_naso_proboscis_bat
+    TIP_06: Pteronotus_mesoamericanus_bats
+    TIP_07: Desmodus_rotundus_common_vampire_bat
+    TIP_08: Phyllostomus_discolor_pale_spear_nosed_bat
+    TIP_09: Sturnira_hondurensis_bats
+    TIP_10: Artibeus_lituratus_great_fruit_eatingbat
+    TIP_11: Tadarida_brasiliensis_Brazilian_free_tailed_bat
+    TIP_12: Antrozous_pallidus_pallid_bat
+    TIP_13: Eptesicus_fuscus_big_brown_bat
+    TIP_14: Myotis_myotis_bats
+    TIP_15: Myotis_yumanensis_bats
+  # Optional re-entry points (each BED/GFF contains exactly one chromosome).
+  # qualified_bed: data/discovery/qualified/{chrom}.bed
+  # tested_bed: data/discovery/tested/{chrom}.bed
+  # score_gff: data/discovery/scores/{branch}/{chrom}.gff
